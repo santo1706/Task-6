@@ -1,0 +1,74 @@
+#amstrong number
+
+n=int(input("Enter your no:"))
+
+t-n
+
+a-n
+
+c=0
+
+while t>0:
+
+t//=10
+
+c+=1
+
+print (c)
+
+sums=0
+
+while a>0:
+
+d=t%10
+
+sums-d**C
+
+t//=10
+
+if n==sums:
+
+print("Amstrong no")
+
+else:
+
+print("Not an amstrong no")
+
+#spy number
+
+I
+
+n=int(input("Enter your no:"))
+
+t=n
+
+sums=0
+
+prod=1
+
+while t>0:
+
+d=t%10
+
+sums+=d
+
+prod*=d
+
+t//=10
+
+if sums==prod:
+
+print("spy no")
+
+else:
+
+print("not a spy no")
+name="santojude"
+
+print(name)
+
+print(name[0:5])
+
+I print(name [3:5])
+
+print(name[-4:])
